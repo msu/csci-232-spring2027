@@ -10,9 +10,13 @@ The Programs page (`programs.md`) lists four locally hosted assignments:
 | `programs/program4.html` — Spelling Corrector using Dynamic Programming | April 29, 2027 | [Program 4](https://www.cs.montana.edu/pearsall/classes/spring2026/232/programs/program4.html) |
 
 The HTML bodies were copied from Reese Pearsall's Spring 2026 assignments.
-Assignment wording, rubrics, submission instructions, and the original
-11:59 p.m. deadline were preserved. The due dates and local asset URLs were
-updated, and each page includes a source credit.
+Assignment requirements, rubrics, and the original 11:59 p.m. deadline were
+preserved. The due dates and local asset URLs were updated, and each page
+includes a source credit. The partnership and submission policy now allows
+optional, self-selected pairs to make one Canvas submission with both names
+clearly listed. Every student is responsible for knowing the entire program
+for the Friday quiz following its deadline. This policy appears in the
+syllabus, the Programs overview, and each assignment's submission requirements.
 
 Edit the assignment HTML file to change its content. The `due_date` field at
 the top controls the date on both that assignment and the Programs overview.
