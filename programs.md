@@ -2,7 +2,7 @@
 layout: page
 title: Programs 
 nav_exclude: false 
-description: Description of course project.
+description: Description of program assignments.
 ---
 
 # Programs

@@ -22,8 +22,11 @@ as the course syllabus. Please read through.
 
 ## Class Meetings 
 
-When? T,R 09:25-10:40\
-Where? TBD
+Lectures are in Gianforte Hall 200, from 10:50am to 12:05pm MWF
+
+Labs are in Roberts Hall 111. There are two sections, 10:00-11:50am and
+12:00-2:00pm
+
 
 ## Description
 
@@ -37,11 +40,6 @@ Course Outcomes:
 TODO
 
 ## Prerequisites
-
-
-
-
-
 
 Prerequisites: A passing grade in CSCI 132. CSCI 246 is a recommended
 prerequisite or corequisite.
