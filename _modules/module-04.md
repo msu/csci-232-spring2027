@@ -1,27 +1,19 @@
 ---
-title: Additional Topics 
+title: Block 4
 ---
 
-17 Nov
-: Distances and Stability [[notes]({{ site.baseurl }}/assets/pdfs/11-17_board.pdf)] 
-  : EH, Sections VIII; DW Sec. 3.2.1 
-: **Quiz**{: .label .label-darkorchid} (15 minutes)
-
-19 Nov
-: Topological Descriptors [[notes]({{ site.baseurl }}/assets/pdfs/11-19_board.pdf)] 
-  : TBD 
-
-1 December 
-: **Project Presentations**{: .label .label-red } [TBD]
-
-3 December 
-: **Project Presentations**{: .label .label-red } [TBD]
-
-8 December 
-: **Project Presentations**{: .label .label-red } [TBD]
-
-10 December 
-: **Project Presentations**{: .label .label-red } [TBD]
-
-Finals Week
-: **Exam 3 (Final Exam)**{: .label .label-purple }
+| Date   | Topic                  | Readings / Resources |
+|:-------|:-----------------------|:---------------------|
+| 6 Apr  | **TBD** [worksheet]    |                      |
+| 8 Apr  | **TBD** [worksheet]    |                      |
+| 9 Apr  | **Lab 7** [lab]          |                      |
+| 13 Apr | **TBD** [worksheet]    |                      |
+| 15 Apr | **TBD** [worksheet]    |                      |
+| 16 Apr | **Lab 8** [lab]          |                      |
+| 20 Apr | **TBD** [worksheet]    |                      |
+| 22 Apr | **TBD** [worksheet]    |                      |
+| 23 Apr | **Lab 9** [lab]          |                      |
+| 27 Apr | **TBD** [worksheet]    |                      |
+| 29 Apr | **TBD** [worksheet]    |                      |
+| 30 Apr | **Quiz 4** [quiz]          |                      |
+| 4 May  | **Final Exam: 10am-11:50am**     |                      |
