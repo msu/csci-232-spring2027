@@ -1,0 +1,132 @@
+---
+layout: "page"
+title: "Program 4"
+parent: "Programs"
+nav_order: 4
+permalink: "/programs/program4/"
+assignment_name: "Spelling Corrector using Dynamic Programming"
+due_date: "2027-04-29"
+original_source: "https://www.cs.montana.edu/pearsall/classes/spring2026/232/programs/program4.html"
+---
+
+<h1>Program 4: Spelling Corrector using Dynamic Programming</h1>
+
+
+<h2>Due Date and Submission Requirements</h2>
+
+<ul>
+  <li>Due Date: {{ page.due_date | date: '%A, %B %-d, %Y' }} at 11:59 p.m.</li>
+  <li>Partner Information: You are allowed to work with one partner. Both group members need to submit to Canvas. Be sure to indicate in your submission who your partner is. Each Java class should have the name of each student in a comment at the top of the program</li> 
+  <li> Submission Instructions: Upload your solutions (.java files) to the Canvas Program 4 Dropbox. </li>
+
+</ul>
+
+
+
+<h3>Background and Directions </h3>
+In this assignment, you will be building a program that identifies misspelled words in a sentence, and then suggests a list of similar words (similar to if you mispelled something you were googling). You will use the Edit Distance Dynamic Programming (discussed during lecture) to identify similar words to the misspelled word.
+
+<br>
+You will use <a href="{{ '/assets/programs/program4/words.txt' | relative_url }}">words.txt</a> as a list of words in the English dictionary. It contains (most) words in the dictionary. The user will enter a setence, and you will first need to identify any misspelled and print out which words were misspelled. A mispelled word is a word that does not appear in the English dictionary (words.txt). You should store your dictionary words in a data structure that offers the <b>fastest</b> searching time. For each misspelled word, you will need to compute the edit distance between that word and all words in the input file (words.txt). You should be able to copy and paste the code that we wrote in class.
+
+<br><br>
+
+You will need to identify if the user input word is mispelled and place a &lt; and &gt; around the word. Words may be uppercase, lowercase, or a mixture of both. Words may also end in a punctuation mark (. , ! ? ). Be sure to pay attention to the sample output. Words that end in a punctuation mark may be mispelled, and the punctiation should not appear in the &lt; and &gt;. If the word is misspelled, you will need to identify the top 5 words that are the most similar to the misspelled word, along with their edit distance.
+The program should keep on looping and asking for a new sentece. All the words in the input file are lower case, so you will need to convert the input word to be lowercase.
+
+<br><br>
+
+If a sentence has no spelling mistakes, then a "Good job" message should be printed out.
+
+<h3> Input files </h3>
+<ul>
+    <li><a href="{{ '/assets/programs/program4/words.txt' | relative_url }}"><tt>words.txt</tt></a> contains a list of (most) of the words in the english dictionary.</li>
+</ul>
+
+<h3> Coding Style and Readability </h3>
+I want to ensure that you are writing quality, readable code, so 10% of your grade will come from code readability and coding style. These are the things that the TAs and I will be checking for:
+<ul>
+  <li><b>Comments.</b> Each method should have a brief comment explaining what it does or why its there. Getter and Setter methods don't need comments. If you have a long, complex line of code, you should probably leave a comment explaining that line of code as well.</li>
+  <li><b>Indentation.</b> Your indentation should be consistent. Code that belong inside of a class, method, loop, if statement should be indented inside of it. If you are using Eclipse, you can press CTRL + A to highlight all your code, and then CTRL + I to auto format/indent your code. </li>
+  <li><b>Dead code.</b> Large chunks of code that are commented out, or never executed should not be submitted. Delete any dead code before you submit. If you have a few print statements for debugging purposes commented out, that is fine.</li>
+  <li><b>Naming Conventions.</b> Class names need to be capitalized. The first letter of method names and variable names should not be capitalized.</li>
+</ul>
+
+
+<h3> Sample Output </h3>
+<ul>
+<li><a href="{{ '/assets/programs/program4/program4_output1.PNG' | relative_url }}">Sample output showing spell corrections</a></li>
+<li><a href="{{ '/assets/programs/program4/program4_output2.PNG' | relative_url }}">Sample output showing spell corrections</a></li>
+<li><a href="{{ '/assets/programs/program4/program4_output3.PNG' | relative_url }}">Sample output showing a sentence where all words are spelled correctly</a></li>
+<br>
+<li>Your words still need to be an ascending order, and the edit distance caclcuations still need to be correct, but your output might have a slightly different ordering of words, and that is ok! There might be some words you see in your output that were not seen in my sample output, and if the edit distance calcuation is correct, there should be nothing to worry about.</li>
+
+
+</ul>
+<h3>Optional Hints</h3>
+
+<br><br>
+
+I would recommend making a <tt>Word</tt> class that holds the text of the word, and the edit distance between the word and the user input.
+
+<br>
+You can use a PriorityQueue&lt;Word&gt; to hold the words, and then sort it from least to greatest based on the edit distance of the objects.
+
+
+
+
+
+<h3>Restrictions</h3>
+You must use the Edit Distance dynamic programming algorithm we discussed in class.
+
+
+<h3>Grading (100 points) </h3>
+<style type="text/css">
+    .tg  {border-collapse:collapse;border-spacing:0;}
+    .tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+      overflow:hidden;padding:10px 5px;word-break:normal;}
+    .tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+      font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+    .tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
+    .tg .tg-0lax{text-align:left;vertical-align:top}
+    </style>
+    <table class="tg">
+    <thead>
+      <tr>
+        <th class="tg-0pky">Criteria</th>
+        <th class="tg-0pky">Points</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="tg-0pky">Program identifies mispelled words in the sentence and surronds them with &lt; and &gt; </td>
+        <td class="tg-0pky">10</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">Program computes the edit distance between the misspelled word and all words in the text file</td>
+        <td class="tg-0pky">30</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">Program prints out top 5 words with the smallest edit distance for each word</td>
+        <td class="tg-0pky">20</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">Dynamic Programming is&nbsp;&nbsp;used to compute edit distance</td>
+        <td class="tg-0pky">20</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">Program continually loops and asks for a new sentence</td>
+        <td class="tg-0pky">10</td>
+      </tr>
+      <tr>
+        <td class="tg-0lax">Your program follows good coding style and readability practices</td>
+        <td class="tg-0lax">10</td>
+      </tr>
+    </tbody>
+    </table>
+<br><br><br><br><br><br>
+
+<a href="https://www.youtube.com/watch?v=15nNY7uofNw">Program 4 solution</a>
+
+<hr>
+<p class="fs-2">Adapted from <a href="{{ page.original_source }}">Reese Pearsall’s CSCI 232, Spring 2026</a>.</p>

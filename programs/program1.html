@@ -1,0 +1,200 @@
+---
+layout: "page"
+title: "Program 1"
+parent: "Programs"
+nav_order: 1
+permalink: "/programs/program1/"
+assignment_name: "Akinator"
+due_date: "2027-02-11"
+original_source: "https://www.cs.montana.edu/pearsall/classes/spring2026/232/programs/program1.html"
+---
+
+<h1>Program 1: Akinator</h1>
+
+
+<h2>Due Date and Submission Requirements</h2>
+
+<ul>
+  <li>Due Date: {{ page.due_date | date: '%A, %B %-d, %Y' }} at 11:59 p.m.</li>
+  <li>Partner Information: You are allowed to work with one partner. Both group members need to submit to Canvas. Be sure to indicate in your submission who your partner is. Each Java class should have the name of each student in a comment at the top of the program</li> 
+  <li> Submission Instructions: Upload your solutions (.java files) to the Canvas Program 1 Dropbox. </li>
+
+</ul>
+
+
+
+<h3>Background and Directions </h3>
+
+<a href="https://en.akinator.com/"> Akinator</a> was a popular website that come out back in the late 2000s. Users think of a character, and Akinator will attempt to determine who you are thinking of by asking a series of questions.
+<br><br>
+In this program, you will build an application that uses a Binary Search Tree (BST) to identify characters just like Akinator. If the program is unable to identify the character, it will gather information from the user so it can remember that character in the future. 
+Characters can be classified by their characteristics (fictional, from a movie, superhero, athletic, etc). The user will answer a series of yes or no questions, until the program is ready to make a guess. If the programs correctly guesses the character, the program will loop and  ask if they want to identify another character, and the process is repeated.
+<br><br>
+If the program makes an incorrect guess, it will remember this character in future program executions. 
+<br><br>
+You can imagine representing these characteristics in a tree-like structure where internal nodes are characteristics (fictional, from a movie, superhero, athletic, etc) and leaf nodes are character (Tom Brady, Batman, Reese Pearsall). Because each characteristic can be answered with yes or no, we can represent this classification system as a binary tree (each internal node has two children).
+
+
+
+You will read in this BST from a file, and then add nodes as you discover more character. Knowledge gained from the user must <b>persist</b> between program executions, so you will need to write out to the file and update the file when new characters are discovered. When you run the program the next day, it should remember all the new characters discovered from yesterday.
+
+Conceptually, this is what the tree will look like (white nodes are internal, grey nodes are leaf nodes).
+
+<br>
+
+<img src="{{ '/assets/programs/program1/charactertree.png' | relative_url }}"> 
+
+<h4>Part 1: Loading the BST</h4>
+
+The first step is to write a method that constructs a baseline identification tree, which will be created from an input file that has information. Here is how the initial input file will look:
+
+<pre>
+
+	7,real <br>
+	3,an athlete <br>
+	13,from a movie <br>
+	1,retired <br>
+	5,a singer <br>
+	11,a superhero <br>
+	15,from a video game <br>
+	0,Tom Brady <br>
+	2,Tommy Mellott <br>
+	4,Sabrina Carpenter <br>
+	6,Reese Pearsall <br>
+	9,a web shooter <br>
+	12,Indiana JOnes <br>
+	14,Arthur Morgan <br>
+	16,Michael Scott <br>
+	8,Spiderman <br>
+	10,Batman <br>
+</pre>
+
+This is a breadth-first output of nodes from the BST. Each node has a Node number, and the prompt (for internal nodes) or characters (for leaf nodes). <br>
+The Node numbers were derived from an in-order traversal of nodes in the tree. Because our application is a BST, we can use these node numbers to place the nodes in their correct spots. <br>
+Notice that when node numbers are applied, you can see how this is a BST.
+When we build this tree using our BST insert() method, and because we have node numbers that go along with each character/prompt, our insert() method will always build the tree with the correct structure.
+<br>
+<img src="{{ '/assets/programs/program1/charactertreelabeled.png' | relative_url }}"> <br>
+
+You will use the BST insert() method that we wrote in class (you may need to make slight modifications) and insert each line from the file into the tree, creating each Node object properly. 
+After you think you have your load method working properly, you can run a breadth-first method and verify that your tree got built properly.
+    
+<h4>Part 2: Using Tree to identify an Character</h4>
+
+Next, you should write a method that will use the BST to identify an Character. The user will then try to identify an character by answering queries from your application. 
+If your application eventually settles on the correct character, great, if not, it will inquire as to the differentiating trait between the character being identified and the leaf it had settled on.
+ NOTE: You must provide the information that I provide in my output in this circumstance (e.g. I dont know any real, not athletic, singer characters that are not Sabrina Carpenter). This amounts to your position in the classification tree. 
+It will then create a new internal node and new leaf node to represent that trait as well as the new character. The program should loop and continue to ask the user if they would like to identify another character. Sample
+output is provided at the end of this assignment. 
+
+<h4>Part 3: Saving the Tree</h4>
+You must also save your tree to a .txt file
+when the program exits and reload the tree when it begins again. This enables your AI to
+keep learning across sessions. If new node(s) are added to the tree during program execution, you will need to relabel your nodes, and write out each node to <tt>tree.txt</tt>, so it can remember the new nodes during the next program execution. When you relabel your nodes, you want to apply a consecutive counter to each node using inorder traversal, and then write out using breadth-first
+
+<h3> Coding Style and Readability </h3>
+I want to ensure that you are writing quality, readable code, so 10% of your grade will come from code readability and coding style. These are the things that the TAs and I will be checking for:
+<ul>
+  <li><b>Comments.</b> Each method should have a brief comment explaining what it does or why its there. Getter and Setter methods don't need comments. If you have a long, complex line of code, you should probably leave a comment explaining that line of code as well.</li>
+  <li><b>Indentation.</b> Your indentation should be consistent. Code that belong inside of a class, method, loop, if statement should be indented inside of it. If you are using Eclipse, you can press CTRL + A to highlight all your code, and then CTRL + I to auto format/indent your code. </li>
+  <li><b>Dead code.</b> Large chunks of code that are commented out, or never executed should not be submitted. Delete any dead code before you submit. If you have a few print statements for debugging purposes commented out, that is fine.</li>
+  <li><b>Naming Conventions.</b> Class names need to be capitalized. The first letter of method names and variable names should not be capitalized.</li>
+</ul>
+   
+<h3> Input file </h3>
+I am not giving you any starting code. You will develop this solution from scratch. However, I will provide you with a baseline input file that builds a basic character identification tree.
+<ul>
+    <li><a href="{{ '/assets/programs/program1/tree.txt' | relative_url }}">tree.txt</a></li>
+</ul>
+
+
+<h3> Sample Output </h3>
+You dont have to exactly match this output, but it should look <i>very</i> similar.
+
+<ul>
+    <a href="{{ '/assets/programs/program1/program1_output1.png' | relative_url }}">Sample output where the program correctly guesses the character</a> <br>
+    <a href="{{ '/assets/programs/program1/program1_output2.png' | relative_url }}">Sample output where the program correctly guesses another character</a> <br>
+
+    <a href="{{ '/assets/programs/program1/program1_output3.png' | relative_url }}">Sample output where the program encounters an character it does not know, and then stores its information.</a> <br>
+    <a href="{{ '/assets/programs/program1/program1_output4.png' | relative_url }}">Sample output where the program encounters another character it does not know, and then stores its information.</a> <br>
+	<br><br>
+    In the Elvis example above (screenshot #3), the program stores information about the new characters, and the updated identification tree should look like this
+    <br>
+    <img src="{{ '/assets/programs/program1/charactertree_updated.png' | relative_url }}"> 
+</ul>
+
+
+<h3>Optional Hints</h3>
+
+You are welcome to design your solution in whichever way makes sense to you, but I would recommend having a <tt>CharacterTree</tt>, <tt>Node</tt>, and <tt>Demo</tt> class.
+
+<br> <br>
+
+When a new character is discovered, the old leaf always becomes the new right child, the new node becomes the new left child, and the new characteristic becomes the internal Node
+
+<br><br>
+
+You will likely need to have some kind of <tt>breadthFirst() </tt> and </tt>inOrder()</tt> method for labeling nodes and writing out to the file.
+
+<br><br>
+
+Do not "remove" any nodes. Simply update the text of the old leaf node with the text of the new internal node  
+
+<h3>Grading (100 points) </h3>
+<style type="text/css">
+    .tg  {border-collapse:collapse;border-spacing:0;}
+    .tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+      overflow:hidden;padding:10px 5px;word-break:normal;}
+    .tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+      font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+    .tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}
+    .tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
+    </style>
+    <table class="tg">
+    <thead>
+      <tr>
+        <th class="tg-0pky">Criteria</th>
+        <th class="tg-c3ow">Points</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="tg-0pky">Tree is read in from a file (tree.txt) and constructed properly with the insert() method</td>
+        <td class="tg-c3ow">20</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">When identifying an character, the tree is properly traversed, and the correct prompt is asked</td>
+        <td class="tg-c3ow">10</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">The tree is able to identify character correctly</td>
+        <td class="tg-c3ow">10</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">If the tree finds a new character, it prints out the path, and then prompts the user for the new characteristic</td>
+        <td class="tg-c3ow">20</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">The tree remembers new character in different program executions (persistence)</td>
+        <td class="tg-c3ow">20</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">The tree is written out to the same file (tree.txt), and includes and new character/traits</td>
+        <td class="tg-c3ow">10</td>
+      </tr>
+      <tr>
+        <td class="tg-0pky">Your code follows good style and readability practices, and also contains comments</td>
+        <td class="tg-c3ow">10</td>
+      </tr>
+
+    </tbody>
+    </table>
+    
+
+
+<br><br><br><br><br><br>
+
+<a href="https://www.youtube.com/watch?v=wKnfyrGZwA0&ab_channel=kw%C3%ABb">Program 1 solution</a>
+
+<hr>
+<p class="fs-2">Adapted from <a href="{{ page.original_source }}">Reese Pearsall’s CSCI 232, Spring 2026</a>.</p>

@@ -1,0 +1,140 @@
+---
+layout: "page"
+title: "Program 2"
+parent: "Programs"
+nav_order: 2
+permalink: "/programs/program2/"
+assignment_name: "Scorigami"
+due_date: "2027-03-04"
+original_source: "https://www.cs.montana.edu/pearsall/classes/spring2026/232/programs/program2.html"
+---
+
+<h1>Program 2: Scorigami</h1>
+
+
+<h2>Due Date and Submission Requirements</h2>
+
+<ul>
+  <li>Due Date: {{ page.due_date | date: '%A, %B %-d, %Y' }} at 11:59 p.m.</li>
+  <li>Partner Information: You are allowed to work with one partner. Both group members need to submit to Canvas. Be sure to indicate in your submission who your partner is. Each Java class should have the name of each student in a comment at the top of the program</li> 
+  <li> Submission Instructions: Upload your solutions (.java files) to the Canvas Program 2 Dropbox. </li>
+</ul>
+
+
+
+<h3>Background and Directions </h3>
+A <a href="https://en.wikipedia.org/wiki/Scorigami">Scorigami</a> is a final NFL score that has never happened before in a sport or league's history. On November 16th, 2025, the Buffalo Bills beat the Tampa Bay Buccaneers with a final score of 44-32. This is the first time 44-32 has occured in the history in the NFL, hence the game resulted in a <b>scorigami</b>. Reese also had to face Josh Allen that week in fantasy (rip).
+<a href="https://youtu.be/9l5C8cGMueY?si=-GCOeUTOVK9DJ_lF">This is a great youtube video</a> that explains the art of Scorigami, and <a href="https://nflscorigami.com/"> this is a great website</a> that tracks all Scorigamis.
+<br><br>
+In this assignment, you will read in a large files of (mostly) every NFL score that has occured, and you will be build a program that keeps track of Scorigami information, very similar to that website. You will heavily utilize HashMaps in the assignment.
+
+<h4> Part I: Reading from the file</h4>
+You will read in <a href="{{ '/assets/programs/program2/nfl_scores.csv' | relative_url }}">nfl_scores.csv</a>, which is a csv file of every NFL score since 1966. You will need to keep track of information for each Scorigami, and data will need to be loaded into a HashMap that maps a score ("17-23") to a Scorigami Object.
+
+<img src="{{ '/assets/programs/program2/setup.png' | relative_url }}">
+<br>
+You will need to make sure that "12-20" and "20-12" is treated as the same score. You will need to figure out how this in your code. If you have the same Scorigami object for "12-20" and "20-12", then that is duplicate information and that might lead to incorrect answers later on.
+<br>
+Once you have your HashMap loaded, you are ready to do some analysis!
+<br>
+<h4> Part II: Getting a scorigami by score</h4>
+You will need to write a short menu, and menu option #1 should allow the user to enter a score, and your program will print out Scorigami information for that score. It should print out the score, what teams were playing, the date, and the latest occurance of that score (very similar to the Scorigami website). Note that your output needs to print out the score, but it does not necessarily need to print out which team won (it only needs to print out which teams were playing).
+<br><br>
+You will need to make sure the same information is printed when the user enters 12-20 and 20-12 (they are treated as the same score).
+<br><br>
+You need to make sure the user enters a valid score format (12-20, 20-12). If the user enters an invalid format (12,20  aslkdasd-12) the program should not crash.
+<h4> Part III: Team involved in most scorigamis</h4>
+Menu option #2 should compute and print out which NFL team was involved in the most scorigamis. You will use your HashMap from part 1, but you will also need to use another HashMap for this part. The answer you find should be the exact same answer as seen in the sample output. Don't listen to what google/chatgpt says. Remember that we are working with a slightly different dataset.
+
+<h4> Part IV: Scorigamis by month</h4>
+Menu option #3 should compute and print out the number of Scorigamis by month (January-December). You will use your HashMap from part 1, but you will also need to use another HashMap (maybe two) for this part. Make sure your output answer and format matches the sample output exactly
+
+<h4> Part V: Scorigamis Occurances by Stadium</h4>
+Menu option #4 should compute and print out the number of scorigami occurances by stadium. For example, 43 Scorigamis have occured in Lambeau Field, and 29 Scorigamis have occured in Cleveland Municipal Stadium and Oakland Coliseum. You will use your HashMap from part 1, but you will also need to use another HashMap (probably two) for this part. You will need a HashMap that maps Integers (occurances) to LinkedLists of Strings (stadiums). 
+
+
+<h3> Coding Style and Readability </h3>
+I want to ensure that you are writing quality, readable code, so 10% of your grade will come from code readability and coding style. These are the things that the TAs and I will be checking for:
+<ul>
+  <li><b>Comments.</b> Each method should have a brief comment explaining what it does or why its there. Getter and Setter methods don't need comments. If you have a long, complex line of code, you should probably leave a comment explaining that line of code as well.</li>
+  <li><b>Indentation.</b> Your indentation should be consistent. Code that belong inside of a class, method, loop, if statement should be indented inside of it. If you are using Eclipse, you can press CTRL + A to highlight all your code, and then CTRL + I to auto format/indent your code. </li>
+  <li><b>Dead code.</b> Large chunks of code that are commented out, or never executed should not be submitted. Delete any dead code before you submit. If you have a few print statements for debugging purposes commented out, that is fine.</li>
+  <li><b>Naming Conventions.</b> Class names need to be capitalized. The first letter of method names and variable names should not be capitalized.</li>
+</ul>
+
+<h3> Input files </h3>
+<ul>
+    <li><a href="{{ '/assets/programs/program2/nfl_scores.csv' | relative_url }}">nfl_scores.csv</a></li>
+</ul>
+
+
+<h3> Sample Output </h3>
+<ul>
+    <li><a href="{{ '/assets/programs/program2/program2_menuoption1.out' | relative_url }}">Sample output of menu option #1</a></li>
+    <li><a href="{{ '/assets/programs/program2/program2_menuoption2.png' | relative_url }}">Sample output of menu option #2</a></li>
+    <li><a href="{{ '/assets/programs/program2/program2_menuoption3.png' | relative_url }}">Sample output of menu option #3</a></li>
+    <li><a href="{{ '/assets/programs/program2/program2_menuoption4.out' | relative_url }}">Sample output of menu option #4</a></li>
+</ul>
+
+
+
+<h3>Restrictions</h3> 
+You must use a HashMap for loading your Scorigami data for part I, and you must use a HashMap for parts III, IV, and V.
+<h3>Grading (100 points) </h3>
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}
+.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
+</style>
+<table class="tg"><thead>
+  <tr>
+    <th class="tg-0pky">Criteria</th>
+    <th class="tg-c3ow">Points</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td class="tg-0pky">Your program loads Scorigami objects into a HashMap (Part I)</td>
+    <td class="tg-c3ow">20</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Getting scorigami by score returns correct information (Part II)</td>
+    <td class="tg-c3ow">10</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Your HashMap has the correct data (12-20 and 20-12 returns the same information)</td>
+    <td class="tg-c3ow">10</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Your program prints out the correct output for scores that have not happened yet</td>
+    <td class="tg-c3ow">5</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">The team with most scorigamis is correct (part III)</td>
+    <td class="tg-c3ow">15</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Scorigamis by month is correct (part IV)</td>
+    <td class="tg-c3ow">15</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Scorigami occurances by Stadium is correct (Part V)</td>
+    <td class="tg-c3ow">15</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Your code follows good code style and readability practices, and also contains comments</td>
+    <td class="tg-c3ow">10</td>
+  </tr>
+</tbody></table>
+    
+NOTE: If your code does not compile, correctness cannot be verified, and you won’t receive any points for your code. Turn in code that compiles!
+
+<br><br><br><br><br><br>
+
+<a href="https://www.youtube.com/watch?v=8UIEb3phWPM">Program 2 solution</a>
+
+<hr>
+<p class="fs-2">Adapted from <a href="{{ page.original_source }}">Reese Pearsall’s CSCI 232, Spring 2026</a>.</p>

@@ -13,9 +13,9 @@
 # you will see them accessed via {{ site.title }}, {{ site.github_repo }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: CSCI 535
-tagline: Computational Topology 
-description: A graduate course on computational topology and topological data analysis. 
+title: CSCI 232
+tagline: Data Structures and Algorithms
+description: An undergraduate course covering topics in data structures, algorithms and computational complexity 
 author: Brittany Terese Fasy
 baseurl: '/csci-232-spring2027' # the subpath of your site, e.g. /blog
 url: 'https://msu.github.io/' # the base hostname & protocol for your site, e.g. http://example.com

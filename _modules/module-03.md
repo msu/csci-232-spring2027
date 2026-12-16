@@ -14,5 +14,5 @@ title: Block 3
 | **25 Mar**{: .assessment-date } | **Exam 1**{: .assessment-badge .exam-badge } |  |
 | 26 Mar | **University Day - No Lab** |  |
 | 30 Mar | **TBD** [worksheet] |  |
-| 1 Apr | **TBD** [worksheet]<br>[Program 3 due]({{ '/programs/' | relative_url }}#program-3){: .program-due } |  |
+| 1 Apr | **TBD** [worksheet]<br>[Program 3 due]({{ '/programs/program3/' | relative_url }}){: .program-due } |  |
 | **2 Apr**{: .assessment-date } | **Quiz 3**{: .assessment-badge .quiz-badge } [Quiz 3] |  |

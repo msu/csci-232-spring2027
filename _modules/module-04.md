@@ -14,6 +14,6 @@ title: Block 4
 | 22 Apr | **TBD** [worksheet] |  |
 | 23 Apr | **Lab 9** [lab] |  |
 | 27 Apr | **TBD** [worksheet] |  |
-| 29 Apr | **TBD** [worksheet]<br>[Program 4 due]({{ '/programs/' | relative_url }}#program-4){: .program-due } |  |
+| 29 Apr | **TBD** [worksheet]<br>[Program 4 due]({{ '/programs/program4/' | relative_url }}){: .program-due } |  |
 | **30 Apr**{: .assessment-date } | **Quiz 4**{: .assessment-badge .quiz-badge } [quiz] |  |
 | **4 May**{: .assessment-date } | **Final Exam**{: .assessment-badge .exam-badge } 10am–11:50am |  |

@@ -17,7 +17,7 @@ title: Getting Acquainted
 | 4 Feb | **TBD** [worksheet] |  |
 | 5 Feb | **Lab 3** [Lab 3] |  |
 | 9 Feb | **TBD** [worksheet] |  |
-| 11 Feb | **TBD** [worksheet]<br>[Program 1 due]({{ '/programs/' | relative_url }}#program-1){: .program-due } |  |
+| 11 Feb | **TBD** [worksheet]<br>[Program 1 due]({{ '/programs/program1/' | relative_url }}){: .program-due } |  |
 | **12 Feb**{: .assessment-date } | **Quiz 1**{: .assessment-badge .quiz-badge } [Quiz 1] |  |
 
 
