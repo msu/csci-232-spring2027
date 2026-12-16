@@ -29,36 +29,24 @@ Where? TBD
 
 MSU Course Catalog Description: 
 
-```
-Provides an introduction to topological data
-analysis (TDA). This course will cover the topological, geometric, and algebraic
-tools used in TDA. Specific topics covered include persistent homology, Reeb
-graphs, and minimum homotopy area. Students will explore a data set of their
-choice in a course project, and learn how to apply the tools discussed in
-lecture.
-```
+ Advanced data structures and programming techniques and their application. Topics include: trees, balanced trees, graphs, dictionaries, hash tables, heaps. Examines the efficiency and correctness of algorithms. The laboratory uses Java.
 
-By the end of this course, a student will be able to:
 
-* Explain the basics in topology, as they apply to computing with data.
-* Compute Betti number, topological persistence, homology cycles, Reeb graphs from data.
-* Read recent research papers in the area of computational topology.
-* Articulate, both orally and in writing, mathematical proofs.
-* Demonstrate teamwork skills.
-* Present and critique applications of research in Topological Data Analysis (TDA).
-* Recognize potential applications of TDA.
+Course Outcomes: 
+
+TODO
 
 ## Prerequisites
 
-Prerequisites: This course assumes that you have an undergraduate degree in
-either mathematics or computer science. We assume that you are familiar with the following
-topics: set theory, vector spaces, runtime analysis, basic data structures,
-and proof techniques, including
-proof by induction and proof by contradiction. Although not necessary, a
-suggested prerequesite for this class is either M 461 (Topology), which is
-offered every other Fall (odd years), or CSCI 432/535 (Algorithms).
 
-This is not an exhaustive list of prerequisite topics.
+
+
+
+
+Prerequisites: A passing grade in CSCI 132. CSCI 246 is a recommended
+prerequisite or corequisite.
+
+
 
 ## Land Acknowledgement
 
@@ -105,48 +93,16 @@ Services before the second class meeting.**
 
 Your grade for this class will be determined by:
 
-- 30% Quizzes
-- 45% Exams
-- 10% In-class participation
-- 5% Homework (bi-weekly HW reports)
-- 10% Project 
+TODO 
 
-###  Quizzes and Exams
+###  Exams
 
-Quizzes are based on the reading for the class period in which the quiz is
-taken, or before.
+TODO 
 
-We will have three exams in this course. Each exam will be 15% of the
-grade.  See the schedule for the dates of the exams.
+### Quizzes / Programs
 
-The prerequisite exam, given on Day 2, does not count towards the Exam grade,
-but passing it is a requirement for passing this class. If a student fails this
-exam, they will be given an opportunity for an oral re-examination.
 
-### Homework
-
-Each class period includes suggested reading and sometimes additional problems. The
-homework is a reflection of the effort that you put into working on the problems
-that appear in the reading, as well as any additional problems posted or noted
-during class. Homework
-must be typeset in LaTex using the provided template.  The first and last
-homework have a slightly different format than the rest.
-
-When working on homework problems, it is highly suggested that you do not search
-for answers (either on Google or on ChatGPT or any other means).  You have the
-tools you need in order to solve all problems, without any assistance other than
-the resources posted from the schedule, and your prerequisite knowledge.
-Often, it is helpful to find a
-homework buddy so that you can work on problems together.
-
-All homeworks reports are mandatory, and must be handed in by the due date.
-
-UPDATE: You are expected to work through homework problems listed at the end of
-the assigned readings.
-
-### Project
-
-See [Project]({{ site.baseurl }}/project/) for more details.
+### Labs
 
 ### Attendance
 
@@ -245,10 +201,7 @@ Please note that Dr. Fasy is a mandatory reporter per the Cleary Act.
 
 ## Course Textbook
 
-* (Required) [Computational Topology, by Edelsbrunner and Harer](https://bookstore.ams.org/mbk-69), abbreviated EH
-* (Required) [Computaional Topology for Data Analysis, by Dey and
-  Wang](https://www.cs.purdue.edu/homes/tamaldey/book/CTDAbook/CTDAbook.html),
-  abbreviated [DW]. 
+TODO
 
 ## Use of Materials
 
