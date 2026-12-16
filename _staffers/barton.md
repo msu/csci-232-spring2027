@@ -1,8 +1,8 @@
 ---
 name: Eli Barton
-role: Graduate Teaching Assistant
+role: Teaching Assistant
 email: eli.barton@montana.edu
-photo: eli.jpg
+photo: eli.webp
 meta:
   Office Hours: TBD 
 ---
