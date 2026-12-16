@@ -1,44 +1,24 @@
 ---
-title: Getting Acquainted 
+title: Getting Acquainted
 ---
 
-12 Jan
-: Course Introduction [[worksheet]({{ site.baseurl }}] 
-
-14 Jan
-
-15 Jan
-
-
-19 Jan
-
-21 Jan
-
-22 Jan
-
-
-26 Jan
-
-28 Jan
-
-29 Jan
-
-
-
-2 Feb
-
-4 Feb
-
-5 Feb
-
-
-9 Feb
-
-11 Feb
-
-12 Feb
-
-
+| Date   | Topic                                  | Readings / Resources |
+|:-------|:---------------------------------------|:---------------------|
+| 12 Jan | **Course Introduction** [worksheet]    |                      |
+| 14 Jan | **TBD** [worksheet]                    |                      |
+| 15 Jan | **TBD** [lab]                          |                      |
+| 19 Jan | **TBD** [worksheet]                    |                      |
+| 21 Jan | **TBD** [worksheet]                    |                      |
+| 22 Jan | **TBD** [lab]                          |                      |
+| 26 Jan | **TBD** [worksheet]                    |                      |
+| 28 Jan | **TBD** [worksheet]                    |                      |
+| 29 Jan | **TBD** [lab]                          |                      |
+| 2 Feb  | **TBD** [worksheet]                    |                      |
+| 4 Feb  | **TBD** [worksheet]                    |                      |
+| 5 Feb  | **TBD** [lab]                          |                      |
+| 9 Feb  | **TBD** [worksheet]                    |                      |
+| 11 Feb | **TBD** [worksheet]                    |                      |
+| 12 Feb | **TBD** [lab]                          |                      |
 
 
 
