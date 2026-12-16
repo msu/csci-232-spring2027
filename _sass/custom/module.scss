@@ -2,6 +2,28 @@
 .module {
   @extend %card;
 
+  .assessment-date {
+    color: #b42318;
+    white-space: nowrap;
+  }
+
+  .program-due {
+    display: inline-block;
+    padding: 0.15em 0.5em;
+    border: 1px solid #c7d2fe;
+    border-radius: 4px;
+    background-color: #eef2ff;
+    color: #3730a3;
+    font-weight: 600;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+      background-color: #e0e7ff;
+      text-decoration: underline;
+    }
+  }
+
   h1,
   h2,
   h3,
