@@ -211,6 +211,10 @@ Please note that Dr. Fasy is a mandatory reporter per the Cleary Act.
 
 TODO
 
+## Acknowledgments
+
+We are reusing content from multiple past iterations of CSCI 232.
+
 ## Use of Materials
 
 This syllabus, course lectures and presentations, and any course materials
