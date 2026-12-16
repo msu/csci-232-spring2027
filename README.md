@@ -17,9 +17,8 @@ This repository is for class materials for CSCI 232 in Spring 2027, taught by Pr
 
 MSU Course Catalog Description: 
 
-```
-Advanced data structures and programming techniques and their application. Topics include: trees, balanced trees, graphs, dictionaries, hash tables, heaps. Examines the efficiency and correctness of algorithms. The laboratory uses Java.
-```
+Advanced data structures and programming techniques and their application. Topics include: trees,
+balanced trees, graphs, dictionaries, hash tables, heaps. Examines the efficiency and correctness of algorithms. The laboratory uses Java.
 
 ### Course Links
 

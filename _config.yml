@@ -39,7 +39,7 @@ collections:
   staffers:
   modules:
   schedules:
-  project:
+  programs:
 # Default layouts for each collection type
 defaults:
   - scope:
@@ -62,9 +62,9 @@ defaults:
       layout: schedule
   - scope:
       path: ''
-      type: project 
+      type: programs
     values:
-      layout: project 
+      layout: programs 
 
 compress_html:
   clippings: all
