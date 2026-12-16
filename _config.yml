@@ -17,7 +17,7 @@ title: CSCI 535
 tagline: Computational Topology 
 description: A graduate course on computational topology and topological data analysis. 
 author: Brittany Terese Fasy
-baseurl: '/csci-535-fall2026' # the subpath of your site, e.g. /blog
+baseurl: '/csci-232-spring2027' # the subpath of your site, e.g. /blog
 url: 'https://msu.github.io/' # the base hostname & protocol for your site, e.g. http://example.com
 exclude: ["Gemfile", "Gemfile.lock", "LICENSE"]
 
