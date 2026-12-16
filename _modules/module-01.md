@@ -4,10 +4,10 @@ title: Getting Acquainted
 
 | Date   | Topic                                  | Readings / Resources |
 |:-------|:---------------------------------------|:---------------------|
-| 12 Jan | **Course Introduction** [worksheet]    |                      |
-| 14 Jan | **TBD** [worksheet]                    |                      |
+| 12 Jan |  Syllabus, Review of CSCI 132 [worksheet]    |                      |
+| 14 Jan | Review (Linked Lists, Arrays, Asymptotics) [worksheet]                    |      |
 | 15 Jan | **Lab 0** [Lab 0]                          |                      |
-| 19 Jan | **TBD** [worksheet]                    |                      |
+| 19 Jan | Stacks and Queues [worksheet]                    |                      |
 | 21 Jan | **TBD** [worksheet]                    |                      |
 | 22 Jan | **Lab 1** [Lab 1]                          |                      |
 | 26 Jan | **TBD** [Exam 0]                    |                      |
