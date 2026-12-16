@@ -1,16 +1,16 @@
 ---
 layout: home
-title: CSCI 535, Fall 2026
+title: CSCI 232, Fall 2027
 nav_exclude: true
 permalink: /:path/
 seo:
   type: Course
-  name: Computational Topology (CSCI 535)
+  name: Data Structures and Algorithms (CSCI 232)
 ---
 
-# Computational Topology (CSCI 535)
+# Data Structures and Algorithms (CSCI 232)
 
-This repository is for class materials for CSCI 535 in Fall 2026, taught by Prof. Fasy.
+This repository is for class materials for CSCI 232 in Spring 2027, taught by Prof. Fasy.
 
 
 ## Description
@@ -18,18 +18,13 @@ This repository is for class materials for CSCI 535 in Fall 2026, taught by Prof
 MSU Course Catalog Description: 
 
 ```
-Provides an introduction to topological data
-analysis (TDA). This course will cover the topological, geometric, and algebraic
-tools used in TDA. Specific topics covered include persistent homology, Reeb
-graphs, and minimum homotopy area. Students will explore a data set of their
-choice in a course project, and learn how to apply the tools discussed in
-lecture.
+Advanced data structures and programming techniques and their application. Topics include: trees, balanced trees, graphs, dictionaries, hash tables, heaps. Examines the efficiency and correctness of algorithms. The laboratory uses Java.
 ```
 
 ### Course Links
 
-* [this website](https://msu.github.io/csci-535-fall2026/)
-* [GitHub Repo for this website](https://github.com/msu/csci-535-fall2026)
+* [this website](https://msu.github.io/csci-232-spring2027/)
+* [GitHub Repo for this website](https://github.com/msu/csci-232-spring2027)
 
 ### Credits
 
