@@ -1,0 +1,83 @@
+{%- comment -%}
+  Use Markdown's generated anchors so reference links work and plain mentions
+  or code examples do not count. Scan modules first to prefer worksheet titles
+  from the schedule. Only list PDFs that actually exist in assets/pdfs.
+{%- endcomment -%}
+{%- assign sources = site.modules | concat: site.pages | concat: site.documents | uniq -%}
+{%- assign liquid_open = '{{' -%}
+{%- assign liquid_close = '}}' -%}
+{%- capture source_html -%}
+  {%- for source in sources -%}
+    {%- unless source.url == page.url -%}
+      {%- comment -%}
+        Some pages have not yet been rendered. Resolve literal PDF URL filters
+        before Markdown parsing, since their spaces/pipes break Markdown links.
+      {%- endcomment -%}
+      {%- assign segments = source.content | split: '{{' -%}
+      {%- capture source_markdown -%}
+        {%- for segment in segments -%}
+          {%- if forloop.first -%}
+            {{- segment -}}
+          {%- else -%}
+            {%- assign expression = segment | split: '}}' | first -%}
+            {%- assign argument = expression | split: '|' | first | strip -%}
+            {%- assign quote = argument | slice: 0 -%}
+            {%- if expression contains 'relative_url' or expression contains 'absolute_url' -%}
+              {%- if quote == "'" or quote == '"' -%}
+                {{- argument | remove_first: quote | split: quote | first -}}
+              {%- else -%}
+                {{- liquid_open -}}{{- expression -}}{{- liquid_close -}}
+              {%- endif -%}
+            {%- elsif argument == 'site.baseurl' -%}
+              {{- site.baseurl -}}
+            {%- else -%}
+              {{- liquid_open -}}{{- expression -}}{{- liquid_close -}}
+            {%- endif -%}
+            {{- segment | remove_first: expression | remove_first: liquid_close -}}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      {{- source_markdown | markdownify -}}
+    {%- endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign anchors = source_html | split: '<a ' -%}
+{%- assign pdfs = site.static_files | sort: 'path' -%}
+{%- capture handout_items -%}
+  {%- for pdf in pdfs -%}
+    {%- assign directory = pdf.path | slice: 0, 13 -%}
+    {%- assign extension = pdf.extname | downcase -%}
+    {%- if directory == '/assets/pdfs/' and extension == '.pdf' -%}
+      {%- assign relative_url = pdf.path | relative_url -%}
+      {%- assign absolute_url = pdf.path | absolute_url -%}
+      {%- assign repository_path = pdf.path | remove_first: '/' -%}
+      {%- for anchor in anchors offset: 1 -%}
+        {%- assign attributes = anchor | split: '>' | first -%}
+        {%- if attributes contains 'href="' -%}
+          {%- assign href = attributes | split: 'href="' | last | split: '"' | first -%}
+        {%- elsif attributes contains "href='" -%}
+          {%- assign href = attributes | split: "href='" | last | split: "'" | first -%}
+        {%- else -%}
+          {%- continue -%}
+        {%- endif -%}
+        {%- assign href = href | url_decode | replace: '&quot;', '"' | replace: '&#39;', "'" | strip -%}
+        {%- assign href = href | split: '#' | first | split: '?' | first -%}
+        {%- if href == pdf.path or href == relative_url or href == absolute_url or href == repository_path -%}
+          {%- assign label = anchor | split: '</a>' | first | remove_first: attributes | remove_first: '>' | strip_html | strip -%}
+          {%- if label == empty -%}
+            {%- assign label = pdf.name -%}
+          {%- endif -%}
+          <li><a href="{{ relative_url | escape }}">{{ label }}</a></li>
+          {%- break -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{% if handout_items != empty %}
+<ul>
+  {{ handout_items }}
+</ul>
+{% else %}
+<p>No handouts have been posted yet.</p>
+{% endif %}
